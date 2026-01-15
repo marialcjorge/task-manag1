@@ -48,6 +48,12 @@ Criar do zero um repositório Python com uma API “Task Management System” us
 ### Health
 - [x] `GET /api/health -> {"status": "ok"}`
 
+### Docker + Docs
+- [x] Adicionar `Dockerfile` (python:3.11-slim) rodando `uvicorn`
+- [x] Adicionar `docker-compose.yml` com `db` (postgres:15) e `api` (uvicorn --reload, env_file .env, ports)
+- [x] Adicionar `.coveragerc` omitindo `tests/*`
+- [x] Atualizar `README.md` com setup local (Windows + dica `pydantic_core._pydantic_core`), como rodar uvicorn, pytest e docker compose
+
 ### Testes
 - [x] `tests/conftest.py` com `TestClient` e ajuste de `sys.path`
 - [x] `tests/test_health.py`

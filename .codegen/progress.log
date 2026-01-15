@@ -1,2 +1,4 @@
 [2026-01-15] Session start: initialize repo scaffolding and plan.
 [2026-01-15] Implemented FastAPI app (create_app + /api router), settings via pydantic-settings, in-memory task CRUD, PDF import, in-memory users + JWT auth, health endpoint, and full pytest suite. Switched password hashing to pbkdf2_sha256 for compatibility. All tests passing.
+[2026-01-15] Ran pytest with coverage: 8/8 tests passed (100% success). Coverage for app: 96% total.
+[2026-01-15] Added Dockerfile (python:3.11-slim) + docker-compose (api+postgres), .coveragerc omitting tests, and expanded README with Windows/local setup + uvicorn/pytest/docker instructions. Verified pytest passes.

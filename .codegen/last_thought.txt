@@ -1,1 +1,1 @@
-Repo complete per spec; next optional: add .gitignore, pin dependencies, and add CI workflow. Current state: pytest passing.
+Next: optionally verify docker build/run (docker compose up --build) and consider pinning dependency versions / adding healthcheck to compose.
