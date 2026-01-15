@@ -1,0 +1,2 @@
+[2026-01-15] Session start: initialize repo scaffolding and plan.
+[2026-01-15] Implemented FastAPI app (create_app + /api router), settings via pydantic-settings, in-memory task CRUD, PDF import, in-memory users + JWT auth, health endpoint, and full pytest suite. Switched password hashing to pbkdf2_sha256 for compatibility. All tests passing.

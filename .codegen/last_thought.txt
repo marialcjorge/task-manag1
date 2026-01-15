@@ -1,0 +1,1 @@
+Repo complete per spec; next optional: add .gitignore, pin dependencies, and add CI workflow. Current state: pytest passing.
