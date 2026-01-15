@@ -2,13 +2,4 @@
 
 ## 2026-01-15
 
-Next task: add Docker + documentation updates requested by user.
-
-Plan:
-1) Inspect current packaging (pyproject/README) to know how to install deps in Docker (pip install -e . vs requirements export).
-2) Add Dockerfile based on python:3.11-slim that installs build deps if needed, copies project, installs requirements, and runs uvicorn.
-3) Add docker-compose.yml with postgres:15 (db) and api service; api uses uvicorn --reload, env_file .env, ports mapping.
-4) Add .coveragerc to omit tests/*.
-5) Update README.md with local setup instructions (with emphasis on Windows: recreate .venv; note about pydantic_core._pydantic_core binary wheels and matching python version), how to run uvicorn, pytest, and docker compose.
-6) Run tests and maybe build docker (optional) to validate.
-7) Update .codegen plan/progress and commit.
+User wants me to run the app locally using Docker. I'll first check whether Docker CLI/daemon is available in this environment by running `docker version`. If Docker isn't available (common in this runner), I'll provide a clear step-by-step to run with Docker locally, including creating `.env`, building, starting compose, checking logs, and verifying endpoints.
